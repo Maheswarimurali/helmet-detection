@@ -50,7 +50,7 @@ python detect.py samples/test_video.mp4
 
 Outputs are saved in `outputs/`.
 
-## Reproduce the training (optional)
+## Reproduce the training 
 
 1. Download the dataset from Kaggle into `raw_data/` (`images/` and `annotations/`).
 2. `python prepare_dataset.py` creates `dataset/` and `data.yaml`.
