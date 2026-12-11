@@ -27,7 +27,7 @@ and splits randomly 80/10/10 (4000 train, 500 val, 500 test, seed 42).
 
 ```bash
 python -m venv venv
-venv\Scripts\activate          # Windows (Mac/Linux: source venv/bin/activate)
+venv\Scripts\activate          
 pip install -r requirements.txt
 ```
 
@@ -43,9 +43,9 @@ helmet / no-helmet counts. The trained weights are in `models/best.pt`.
 ## Run detection from the command line
 
 ```bash
-python detect.py samples                 # first 10 images in a folder
-python detect.py samples/some_image.png  # one image
-python detect.py samples/test_video.mp4  # one video
+python detect.py samples                 
+python detect.py samples/some_image.png 
+python detect.py samples/test_video.mp4  
 ```
 
 Outputs are saved in `outputs/`.
